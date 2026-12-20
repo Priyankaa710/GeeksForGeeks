@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/int-str--164410/1?selectedLang=python3">String Repetition and Separation in Python</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 14pt;">Given three inputs <strong>a</strong>, <strong>b</strong>, and <strong>c</strong>, print<strong> </strong>a exactly a times and b exactly b times in the same line, with c printed between them.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input</strong>: a = 6, b = 4, c = &amp;
+<strong>Output:</strong> 666666&amp;4444
+<strong>Explanation</strong>: 6 printed 6 times and 4 printed 4 times separated by c = &amp;.</span></pre><pre><span style="font-size: 18px;"><strong>Input</strong>: a = 1, b = 3, c = #
+<strong>Output:</strong> 1#333
+<strong>Explanation</strong>: 1 is printed once and 3 is printed 3 times, with # between them.
+</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>python-io</code>&nbsp;<code>python</code>&nbsp;
